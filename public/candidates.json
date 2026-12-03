@@ -1,0 +1,2072 @@
+[
+ {
+  "election_id": "72f8c913eee0dc383590",
+  "ballot": "01",
+  "names": [
+   "Angela Verónica Romero Cárdenas",
+   "Gustavo Antonio Rodriguez Echeverria"
+  ],
+  "votes": 808,
+  "official_pct": 76.66,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "72f8c913eee0dc383590",
+  "ballot": "02",
+  "names": [
+   "Dolcey Enrique Amador Fonseca",
+   "Carlos Enrique García Yerena"
+  ],
+  "votes": 157,
+  "official_pct": 14.9,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "e486428ad54132856640",
+  "ballot": "01",
+  "names": [
+   "Danna Cecilia Lozano Caselles",
+   "Jamet Yesid Useche Guardia"
+  ],
+  "votes": 1206,
+  "official_pct": 9.43,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "e486428ad54132856640",
+  "ballot": "02",
+  "names": [
+   "Juan Jose Millan Corzo",
+   "Keilyn Marcela Angarita Vaca"
+  ],
+  "votes": 6215,
+  "official_pct": 48.59,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "e486428ad54132856640",
+  "ballot": "03",
+  "names": [
+   "Deiber Alexander Romo Sanchez",
+   "Erika Barros Alcendra"
+  ],
+  "votes": 3795,
+  "official_pct": 29.67,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "08b75e66bc2475c597e5",
+  "ballot": "01",
+  "names": [
+   "Abraham David Hernandez Gutierrez",
+   "Omar Enrique Guerrero Rodriguez"
+  ],
+  "votes": 1204,
+  "official_pct": 50.69,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "08b75e66bc2475c597e5",
+  "ballot": "02",
+  "names": [
+   "Gustavo Adolfo Rojas Garcia",
+   "Javier Alfonso Jaimes Gonzalez"
+  ],
+  "votes": 675,
+  "official_pct": 28.42,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "e8cd1509a634e4574b24",
+  "ballot": "01",
+  "names": [
+   "Manuela Roldan Gomez",
+   "Geraldinne Saray Ruiz Amaya"
+  ],
+  "votes": 1690,
+  "official_pct": 14.15,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "e8cd1509a634e4574b24",
+  "ballot": "02",
+  "names": [
+   "Yanuris Michell Garcia Barranco",
+   "Jose Eduardo Padilla Murgas"
+  ],
+  "votes": 4312,
+  "official_pct": 36.1,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "e8cd1509a634e4574b24",
+  "ballot": "03",
+  "names": [
+   "Danna Gabriela Leal Rodriguez",
+   "Luis Miguel Toscano Sanchez"
+  ],
+  "votes": 3957,
+  "official_pct": 33.12,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "1074bc00648b2404ec70",
+  "ballot": "01",
+  "names": [
+   "Mirith Marina Del Socorro Vasquez Munive",
+   "Jairo Rafael Martinez Garrido"
+  ],
+  "votes": 374,
+  "official_pct": 36.67,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "1074bc00648b2404ec70",
+  "ballot": "02",
+  "names": [
+   "Sonia Esperanza Aguirre Forero",
+   "Carmen Cecilia Caballero Dominguez"
+  ],
+  "votes": 215,
+  "official_pct": 21.08,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "1074bc00648b2404ec70",
+  "ballot": "03",
+  "names": [
+   "Etna Mercedes Bayona Velasquez",
+   "Rick Keevib Acosta Vega"
+  ],
+  "votes": 344,
+  "official_pct": 33.73,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "924dc781297ffbc2664a",
+  "ballot": "01",
+  "names": [
+   "Pedro Antonio Torres Perez",
+   "Catherine Del Pilar Pacheco Sánchez"
+  ],
+  "votes": 1344,
+  "official_pct": 67.47,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "7c8bc23fa1e894237dd6",
+  "ballot": "01",
+  "names": [
+   "Rolando Enrique Escorcia Caballero"
+  ],
+  "votes": 17,
+  "official_pct": 80.95,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "7c8bc23fa1e894237dd6",
+  "ballot": "02",
+  "names": [
+   "Lucia Yesenia Bustamante Meza"
+  ],
+  "votes": 4,
+  "official_pct": 19.05,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "18a4ee5549e166f456a9",
+  "ballot": "01",
+  "names": [
+   "Ediltrudis Ramos De La Cruz"
+  ],
+  "votes": 35,
+  "official_pct": 83.33,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "86915c2ba069f24c92f4",
+  "ballot": "01",
+  "names": [
+   "Luis Leonardo Camargo Ariza"
+  ],
+  "votes": 43,
+  "official_pct": 70.49,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "027a8f63e576a4cedf7e",
+  "ballot": "01",
+  "names": [
+   "Darwin Dacier Peña González"
+  ],
+  "votes": 18,
+  "official_pct": 60.0,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "027a8f63e576a4cedf7e",
+  "ballot": "02",
+  "names": [
+   "Lyda Raquel Castro Garcia"
+  ],
+  "votes": 11,
+  "official_pct": 36.67,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "f2ec07f70224dbd817ce",
+  "ballot": "01",
+  "names": [
+   "Eliasid David Aguilar Hernandez",
+   "Dayshel Karina Orozco Fragozo"
+  ],
+  "votes": 57,
+  "official_pct": 18.27,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "f2ec07f70224dbd817ce",
+  "ballot": "02",
+  "names": [
+   "Vanessa Valentina Sanchez Charris",
+   "Lourdes Margarita Maestre Salas"
+  ],
+  "votes": 43,
+  "official_pct": 13.78,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "f2ec07f70224dbd817ce",
+  "ballot": "03",
+  "names": [
+   "Paula Andrea Meza Villalba",
+   "Lina Marcela Parra Meneses"
+  ],
+  "votes": 117,
+  "official_pct": 37.5,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "f2ec07f70224dbd817ce",
+  "ballot": "04",
+  "names": [
+   "Armando José Charris Lara",
+   "Donovan Krouss Celedon Segrera"
+  ],
+  "votes": 79,
+  "official_pct": 25.32,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "b06eb5c162d8833576eb",
+  "ballot": "01",
+  "names": [
+   "Elizabeth Castro Quevedo",
+   "Jorge Alfredo Navarro Dominguez"
+  ],
+  "votes": 417,
+  "official_pct": 13.8,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "b06eb5c162d8833576eb",
+  "ballot": "02",
+  "names": [
+   "Osman De Jesús Vanegas Valencia",
+   "Camilo José Ariza Ariza"
+  ],
+  "votes": 178,
+  "official_pct": 5.89,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "b06eb5c162d8833576eb",
+  "ballot": "03",
+  "names": [
+   "Jesús David Bolaño Muñoz",
+   "Alix Darina Fernández Mejía"
+  ],
+  "votes": 1015,
+  "official_pct": 33.6,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "b06eb5c162d8833576eb",
+  "ballot": "04",
+  "names": [
+   "Andrea Camila Gomez Rivera",
+   "Mariana José Castro Botto"
+  ],
+  "votes": 915,
+  "official_pct": 30.29,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "b06eb5c162d8833576eb",
+  "ballot": "05",
+  "names": [
+   "Efrain Jose Ruiz Rebollo",
+   "Ivan Camilo Arrieta Perez"
+  ],
+  "votes": 138,
+  "official_pct": 4.57,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "dede7456ae3a85c690a9",
+  "ballot": "01",
+  "names": [
+   "Veronica Patricia Varela Villa",
+   "Arturo Nelson Charris Fontanilla"
+  ],
+  "votes": 521,
+  "official_pct": 72.87,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "da119a39f1e21866781f",
+  "ballot": "01",
+  "names": [
+   "Carlos Eduardo Padilla Cantillo",
+   "Carlos Labarcés Ballestas"
+  ],
+  "votes": 182,
+  "official_pct": 80.18,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "3a88f141607c02dbe348",
+  "ballot": "01",
+  "names": [
+   "Maria Valeria Sanchez Mercado",
+   "Luis Angel Sierra Reyes"
+  ],
+  "votes": 1119,
+  "official_pct": 40.14,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "3a88f141607c02dbe348",
+  "ballot": "02",
+  "names": [
+   "Katherine Alejandra Castilla Arias",
+   "Betsy Liliana Gomez Rodriguez"
+  ],
+  "votes": 1348,
+  "official_pct": 48.35,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "36f8212f7031bcd06dd1",
+  "ballot": "01",
+  "names": [
+   "Johann Snayder Lafaurie Rivera",
+   "Adolfo De Jesus Cucunuba Hernandez"
+  ],
+  "votes": 342,
+  "official_pct": 81.82,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "b5298d30891051022a98",
+  "ballot": "01",
+  "names": [
+   "Alberto Aragón Muriel",
+   "Roberto Carlos Torres Peña"
+  ],
+  "votes": 246,
+  "official_pct": 83.96,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "45ece94df62698e0d418",
+  "ballot": "01",
+  "names": [
+   "Diana Patricia Acosta Salazar",
+   "Sandra Liliana Sposito Cavallo"
+  ],
+  "votes": 197,
+  "official_pct": 87.95,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "829d90e728fdf7e94894",
+  "ballot": "01",
+  "names": [
+   "Deglis Rosado Álvarez",
+   "Gisella De Jesús Peñaranda Iguarán"
+  ],
+  "votes": 586,
+  "official_pct": 32.25,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "829d90e728fdf7e94894",
+  "ballot": "02",
+  "names": [
+   "Gabriela Gómez López",
+   "Moises David Ospino García"
+  ],
+  "votes": 991,
+  "official_pct": 54.54,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "c5d4c5ad8c108f10f28f",
+  "ballot": "01",
+  "names": [
+   "Adalberto Enrique Lobato Ureche",
+   "Karen Patricia Parejo Zabarain"
+  ],
+  "votes": 288,
+  "official_pct": 81.59,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "9ffb9bca72f4aea81ae4",
+  "ballot": "01",
+  "names": [
+   "Melanie Andrea Palencia Lopez",
+   "Milena Fabiana Martinez Caselles"
+  ],
+  "votes": 470,
+  "official_pct": 29.86,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "9ffb9bca72f4aea81ae4",
+  "ballot": "02",
+  "names": [
+   "Judith Aguilar Balcazar",
+   "Karina Paola Jimenez Mejia"
+  ],
+  "votes": 490,
+  "official_pct": 31.13,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "9ffb9bca72f4aea81ae4",
+  "ballot": "03",
+  "names": [
+   "Juan Sebastian De La Hoz De Armas",
+   "Daniel Ricardo Fontalvo Rojas"
+  ],
+  "votes": 258,
+  "official_pct": 16.39,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "45507a504bb0f70787d3",
+  "ballot": "01",
+  "names": [
+   "Alejandro Parra Mendoza",
+   "Luz Angela Barros Devia"
+  ],
+  "votes": 237,
+  "official_pct": 79.53,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "0bceff318b77cd78d960",
+  "ballot": "01",
+  "names": [
+   "Jose David Vizcaino Camargo",
+   "Cassiannil Chiquinquira Hernandez Madueño"
+  ],
+  "votes": 473,
+  "official_pct": 16.1,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "0bceff318b77cd78d960",
+  "ballot": "02",
+  "names": [
+   "Raul Alfonso Bayter Lara",
+   "Elier Saul Mendoza Martinez"
+  ],
+  "votes": 1143,
+  "official_pct": 38.92,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "0bceff318b77cd78d960",
+  "ballot": "03",
+  "names": [
+   "Álvaro José Ortiz Rizzo",
+   "Luz Angel Rivera Ospino"
+  ],
+  "votes": 986,
+  "official_pct": 33.57,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "5db7358f237dbc0b8bb3",
+  "ballot": "01",
+  "names": [
+   "Carlos Ernesto Ibañez Fernandez",
+   "Gabriel Ernesto Silva Acosta"
+  ],
+  "votes": 354,
+  "official_pct": 58.61,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "32b59627646b1b49da2f",
+  "ballot": "01",
+  "names": [
+   "Jorge Gómez Rojas",
+   "Carlos Arturo Robles Algarín"
+  ],
+  "votes": 173,
+  "official_pct": 73.93,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "cc595475360b3ce69623",
+  "ballot": "01",
+  "names": [
+   "Sebastian David Villalobos Fonseca",
+   "Jean Paul Maldonado Maldonado"
+  ],
+  "votes": 103,
+  "official_pct": 22.01,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "cc595475360b3ce69623",
+  "ballot": "02",
+  "names": [
+   "Nobel Navarro Cadavid",
+   "Valeria Escorcia Borja"
+  ],
+  "votes": 166,
+  "official_pct": 35.47,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "cc595475360b3ce69623",
+  "ballot": "03",
+  "names": [
+   "Junior Kaled Gonzalez Redondo",
+   "Maria Alejandra Ruiz Valencia"
+  ],
+  "votes": 178,
+  "official_pct": 38.03,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "49775ee7ef36d6a89b31",
+  "ballot": "01",
+  "names": [
+   "Freddy De Jesús Vargas Leira",
+   "Humberto Nicolás Calabria Arrieta"
+  ],
+  "votes": 11,
+  "official_pct": 100.0,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "eed302d80bf4fc6383cd",
+  "ballot": "01",
+  "names": [
+   "Valentina María Quintero Terraza",
+   "Dilanyc Diaz Barragan"
+  ],
+  "votes": 64,
+  "official_pct": 15.13,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "eed302d80bf4fc6383cd",
+  "ballot": "02",
+  "names": [
+   "Alvaro Jose Caled Rafael Arrieta Bayona",
+   "María Camila Martinez Moscote"
+  ],
+  "votes": 112,
+  "official_pct": 26.48,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "eed302d80bf4fc6383cd",
+  "ballot": "03",
+  "names": [
+   "Camilo Andres Rebolledo Niebles",
+   "Jesús Daniel Hernández González"
+  ],
+  "votes": 21,
+  "official_pct": 4.96,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "eed302d80bf4fc6383cd",
+  "ballot": "04",
+  "names": [
+   "Ronald Downs",
+   "Anyi Carolina Perez Sibaja"
+  ],
+  "votes": 184,
+  "official_pct": 43.5,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "094c63e825430ed0357d",
+  "ballot": "01",
+  "names": [
+   "Eliecer De Jesus Corro Lopez",
+   "Isadora Eljadue Perez"
+  ],
+  "votes": 116,
+  "official_pct": 81.69,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "951fb762229647fb4b1e",
+  "ballot": "01",
+  "names": [
+   "Milton David Agudelo Rodríguez",
+   "Nicole Michell Muñoz Juvinao"
+  ],
+  "votes": 333,
+  "official_pct": 87.17,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "739b2a1dfb66ee113d87",
+  "ballot": "01",
+  "names": [
+   "Jorge Alfonso Echeverri Pulgarin",
+   "Darley Calvo Chaves"
+  ],
+  "votes": 142,
+  "official_pct": 78.45,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "244739dd677864df981d",
+  "ballot": "01",
+  "names": [
+   "Juan David Coneo Villarreal",
+   "Lucía Isabel Romero Arroyo"
+  ],
+  "votes": 75,
+  "official_pct": 52.08,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "244739dd677864df981d",
+  "ballot": "02",
+  "names": [
+   "Yajhaira Marcela Meriño Pachon",
+   "Brayner Leon Aguilar Matos"
+  ],
+  "votes": 59,
+  "official_pct": 40.97,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "796b16b941009778d7f6",
+  "ballot": "01",
+  "names": [
+   "Natalia Ligia Ramirez Mendoza",
+   "Luis Benicio Torres Gomez"
+  ],
+  "votes": 29,
+  "official_pct": 78.38,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "1da154c4869289487a04",
+  "ballot": "01",
+  "names": [
+   "Mariana Karolin Molina Palencia",
+   "Lorena Nicole Horta Garcia"
+  ],
+  "votes": 63,
+  "official_pct": 20.52,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "1da154c4869289487a04",
+  "ballot": "02",
+  "names": [
+   "Edgardo José Torres Romero",
+   "Juan Sebastián Palomino Plata"
+  ],
+  "votes": 127,
+  "official_pct": 41.37,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "1da154c4869289487a04",
+  "ballot": "03",
+  "names": [
+   "Steffy Rodríguez García",
+   "Sofía Guardiola Ibañez"
+  ],
+  "votes": 94,
+  "official_pct": 30.62,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "59cc8f4a49d77544ccd5",
+  "ballot": "01",
+  "names": [
+   "Aty Senen Zapata",
+   "Valentina Ochoa Rojas"
+  ],
+  "votes": 35,
+  "official_pct": 26.32,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "59cc8f4a49d77544ccd5",
+  "ballot": "02",
+  "names": [
+   "María José Pacheco Pérez",
+   "Geraldine Valero Cuadrado"
+  ],
+  "votes": 69,
+  "official_pct": 51.88,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "59cc8f4a49d77544ccd5",
+  "ballot": "03",
+  "names": [
+   "Yefrey David Feria Lopez",
+   "Gabriela Monroy Yaguna"
+  ],
+  "votes": 20,
+  "official_pct": 15.04,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "748b47a98d0e2f2af69c",
+  "ballot": "01",
+  "names": [
+   "Patricia Ruiz Acero",
+   "Carlos Alberto Franco Esguerra"
+  ],
+  "votes": 19,
+  "official_pct": 90.48,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "441401b36fb38060e554",
+  "ballot": "01",
+  "names": [
+   "Eduardo Esteban Ripoll Iguaran",
+   "Alexander Jovanni Pérez Fontalvo"
+  ],
+  "votes": 26,
+  "official_pct": 96.3,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "4cfca681c1938e7d03c4",
+  "ballot": "01",
+  "names": [
+   "Ana Melissa Zárate Urieles",
+   "Joseph Antonio Ortega Molina"
+  ],
+  "votes": 118,
+  "official_pct": 17.48,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "4cfca681c1938e7d03c4",
+  "ballot": "02",
+  "names": [
+   "Julián Andres Alvarado Reyes",
+   "Jesús Aníbal Fonseca Torres"
+  ],
+  "votes": 144,
+  "official_pct": 21.33,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "4cfca681c1938e7d03c4",
+  "ballot": "03",
+  "names": [
+   "Yulieth Valentina Mercado Suarez",
+   "Daniel Andrés Florez Galindo"
+  ],
+  "votes": 373,
+  "official_pct": 55.26,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "4bad14ba77f360f617da",
+  "ballot": "01",
+  "names": [
+   "Aracelli Lopez Villa",
+   "Xavier Alexander Daza Gómez"
+  ],
+  "votes": 190,
+  "official_pct": 88.37,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "7f9f85da0dc40b0a1edc",
+  "ballot": "01",
+  "names": [
+   "Fredy Jose Jimenez Roa",
+   "Aslyn Ariana Amaris Correa"
+  ],
+  "votes": 267,
+  "official_pct": 49.35,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "7f9f85da0dc40b0a1edc",
+  "ballot": "02",
+  "names": [
+   "Samary Jireh Mora Pedrozo",
+   "Jesus Alberto Troncoso Reyes"
+  ],
+  "votes": 227,
+  "official_pct": 41.96,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "f291bab5eb6fd4787cdf",
+  "ballot": "01",
+  "names": [
+   "Oscar David Meza Bertel",
+   "Ronald Enrique Torres Martinez"
+  ],
+  "votes": 118,
+  "official_pct": 81.94,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "76826efaaa8297c1c26b",
+  "ballot": "01",
+  "names": [
+   "Celina Patricia Anaya Saade",
+   "Melina Paola Quintero Santos"
+  ],
+  "votes": 63,
+  "official_pct": 98.44,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "2eebe97936085a7bd4f6",
+  "ballot": "01",
+  "names": [
+   "Jesús Manuel Pallares Avendaño",
+   "Moises Gabriel Olivero Rodríguez"
+  ],
+  "votes": 152,
+  "official_pct": 49.19,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "2eebe97936085a7bd4f6",
+  "ballot": "02",
+  "names": [
+   "Milagro De Jesús Acosta Candelario",
+   "Jose Antonio Falla Effer"
+  ],
+  "votes": 138,
+  "official_pct": 44.66,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "a6059b008c0834cb8320",
+  "ballot": "01",
+  "names": [
+   "Jaime Alberto Morón Cárdenas",
+   "Luz Helena Díaz Rocca"
+  ],
+  "votes": 29,
+  "official_pct": 90.63,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "ef052200d2cd28749470",
+  "ballot": "01",
+  "names": [
+   "Sheris Maria De La Cruz Pabón",
+   "Diana Leidi Calvo Solano"
+  ],
+  "votes": 47,
+  "official_pct": 38.52,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "ef052200d2cd28749470",
+  "ballot": "02",
+  "names": [
+   "Sandra Carolina Rincon Sanchez",
+   "Belisa Dayana Granados Mejia"
+  ],
+  "votes": 71,
+  "official_pct": 58.2,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "6098aaf3eb873115c75b",
+  "ballot": "01",
+  "names": [
+   "Sonia Gabriela Pérez Buelvas",
+   "Silvana Sanabria Tobias"
+  ],
+  "votes": 74,
+  "official_pct": 21.39,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "6098aaf3eb873115c75b",
+  "ballot": "02",
+  "names": [
+   "Isabella Orejarena Garcia",
+   "Laurenth Andrea Ferreira Beleño"
+  ],
+  "votes": 136,
+  "official_pct": 39.31,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "6098aaf3eb873115c75b",
+  "ballot": "03",
+  "names": [
+   "Elkin David Pérez Suárez",
+   "Yoseph Andrés Rodríguez Vivero"
+  ],
+  "votes": 76,
+  "official_pct": 21.97,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "6098aaf3eb873115c75b",
+  "ballot": "04",
+  "names": [
+   "María Ángel Urieles Mozo",
+   "Melany Dayana De La Rosa Fernandez"
+  ],
+  "votes": 48,
+  "official_pct": 13.87,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "fd39d3172713fa667693",
+  "ballot": "01",
+  "names": [
+   "Patricia De Jesus Lapeira Panneflex",
+   "Tatiana Cecilia Gonzalez Noguera"
+  ],
+  "votes": 46,
+  "official_pct": 100.0,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "0f807cbca1cba94e3268",
+  "ballot": "01",
+  "names": [
+   "Edgardo Jose Lara Palomino",
+   "Adolfo Leon Gomez Cotes"
+  ],
+  "votes": 71,
+  "official_pct": 89.87,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "ad81997c627ef4a465d4",
+  "ballot": "01",
+  "names": [
+   "Johannys López Otero",
+   "María Fernanda Juvinao Ortiz"
+  ],
+  "votes": 56,
+  "official_pct": 60.87,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "ad81997c627ef4a465d4",
+  "ballot": "02",
+  "names": [
+   "Cristian David Hernandez Beleño",
+   "Jesús David González Royero"
+  ],
+  "votes": 35,
+  "official_pct": 38.04,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "6ece79ac0b218d7f3d70",
+  "ballot": "01",
+  "names": [
+   "Jorge Enrique Paramo Granados",
+   "Celene Milanés Batista"
+  ],
+  "votes": 3,
+  "official_pct": 60.0,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "961b3efbc567fc289c7e",
+  "ballot": "01",
+  "names": [
+   "Paula Andrea Sepúlveda Cano",
+   "Liliana Margarita Cortina Peñaranda"
+  ],
+  "votes": 19,
+  "official_pct": 95.0,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "0b92108e058b6d38beac",
+  "ballot": "01",
+  "names": [
+   "Sergio Luis Calderón Guerra",
+   "Juan Esteban Rangel Navarro"
+  ],
+  "votes": 278,
+  "official_pct": 88.54,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "0bcb20648f7b2389d7d0",
+  "ballot": "01",
+  "names": [
+   "Antonio Jose Alvarez Mancilla",
+   "Jaime David Rodríguez Pérez"
+  ],
+  "votes": 82,
+  "official_pct": 73.87,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "2a3c8bdfced60f81fe7d",
+  "ballot": "01",
+  "names": [
+   "Fernan Eliecer Amaya Gamez",
+   "Milagro De Jesus De La Hoz Jaraba"
+  ],
+  "votes": 356,
+  "official_pct": 74.17,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "69d0f0ee8402f43e0af8",
+  "ballot": "01",
+  "names": [
+   "Isaac Manuel Romero Borja",
+   "Jean Rogelio Linero Cueto"
+  ],
+  "votes": 34,
+  "official_pct": 97.14,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "25d6160547b5b190f440",
+  "ballot": "01",
+  "names": [
+   "Gabriel Ignacio Aguas Palencia",
+   "Albeiro Enrique Diaz Valera"
+  ],
+  "votes": 117,
+  "official_pct": 96.69,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "050feba3deb2689f2795",
+  "ballot": "01",
+  "names": [
+   "Sebastian Mauricio Guardiola Rios",
+   "Juan Diego Cahuana Mercado"
+  ],
+  "votes": 115,
+  "official_pct": 23.37,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "050feba3deb2689f2795",
+  "ballot": "02",
+  "names": [
+   "Juan Sebastian Toncel Blanco",
+   "Nataly Marcela Santodomingo Duran"
+  ],
+  "votes": 118,
+  "official_pct": 23.98,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "050feba3deb2689f2795",
+  "ballot": "03",
+  "names": [
+   "Yovanis David Molina Pinto",
+   "Carlos Julio Quintero Acosta"
+  ],
+  "votes": 236,
+  "official_pct": 47.97,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "506a23f04a006d75cc89",
+  "ballot": "01",
+  "names": [
+   "Yenis Margarita Lopez Esalas",
+   "Gustavo Ariel Chang Nieto"
+  ],
+  "votes": 29,
+  "official_pct": 100.0,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "8f62029481f735335003",
+  "ballot": "01",
+  "names": [
+   "Sebastián David Mozo Sanabria",
+   "Leonardo Jesús Ramírez Andrade"
+  ],
+  "votes": 204,
+  "official_pct": 41.46,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "8f62029481f735335003",
+  "ballot": "02",
+  "names": [
+   "Andrés Felipe Gamero Sánchez",
+   "Samuel Vargas Castaño"
+  ],
+  "votes": 246,
+  "official_pct": 50.0,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "0d017606fef09a3648ba",
+  "ballot": "01",
+  "names": [
+   "Daniel Eduardo Llinás Ramírez",
+   "Vincent Mauro Navarro Moreno"
+  ],
+  "votes": 45,
+  "official_pct": 81.82,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "bce89efed2a3c123ff54",
+  "ballot": "01",
+  "names": [
+   "Rafael David Linero Ramos",
+   "Víctor José Olivero Ortiz"
+  ],
+  "votes": 22,
+  "official_pct": 88.0,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "ad16447963a2d7b283f0",
+  "ballot": "01",
+  "names": [
+   "Edward Camilo Perea Lopez",
+   "Samuel David Numa Fernandez"
+  ],
+  "votes": 166,
+  "official_pct": 41.5,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "ad16447963a2d7b283f0",
+  "ballot": "02",
+  "names": [
+   "Jesus David Lazcano Socarras",
+   "Carol Valentina Castellanos Jaimes"
+  ],
+  "votes": 202,
+  "official_pct": 50.5,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "01f1194d04518c6403b8",
+  "ballot": "01",
+  "names": [
+   "Emmanuel Jesus Barragan Aparicio",
+   "Jesus David Prieto Coronado"
+  ],
+  "votes": 89,
+  "official_pct": 14.54,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "01f1194d04518c6403b8",
+  "ballot": "02",
+  "names": [
+   "Laura Sofia Dumar De La Ossa",
+   "Maria Camila Villa Rojano"
+  ],
+  "votes": 194,
+  "official_pct": 31.7,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "01f1194d04518c6403b8",
+  "ballot": "03",
+  "names": [
+   "Alejandra Godoy Baquero",
+   "Daniel David Vega Velasquez"
+  ],
+  "votes": 130,
+  "official_pct": 21.24,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "01f1194d04518c6403b8",
+  "ballot": "04",
+  "names": [
+   "Jorge Javier Gutiérrez Granados",
+   "Valeria Jose Cabarcas Ortega"
+  ],
+  "votes": 178,
+  "official_pct": 29.08,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "e55b2ebf2218529b37f1",
+  "ballot": "01",
+  "names": [
+   "Manuel De Jesús Campuzano Hernández",
+   "Enrique José De La Hoz Domínguez"
+  ],
+  "votes": 28,
+  "official_pct": 84.85,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "b8db60fc5fc1cde2a971",
+  "ballot": "01",
+  "names": [
+   "Jannys Lorena Camargo Racines",
+   "Betsy Liliana Silva Cahuana"
+  ],
+  "votes": 92,
+  "official_pct": 42.01,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "b8db60fc5fc1cde2a971",
+  "ballot": "02",
+  "names": [
+   "Brayan Camilo Diaz Sepulveda",
+   "Hassem David Jabib Negrete"
+  ],
+  "votes": 106,
+  "official_pct": 48.4,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "ee011aeee4e08232f8ba",
+  "ballot": "01",
+  "names": [
+   "Saeko Isabel Gaitán Ibarra",
+   "Harley Zúñiga Clavijo"
+  ],
+  "votes": 11,
+  "official_pct": 64.71,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "ed2503681e7bf6bdf9d6",
+  "ballot": "01",
+  "names": [
+   "Hector Esenhadwerd Barrero Quintana",
+   "Valentina Johana Cadavid Melo"
+  ],
+  "votes": 99,
+  "official_pct": 95.19,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "dcc7cfb1913c1ac77b0c",
+  "ballot": "01",
+  "names": [
+   "Juan Camilo Navarro Barros",
+   "Zayoha Carolina Fontalvo Nieto"
+  ],
+  "votes": 112,
+  "official_pct": 96.55,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "b017fb8121485a1056ab",
+  "ballot": "01",
+  "names": [
+   "Greine Cecilia Ruiz Manga",
+   "Geraldith Paola Fontalvo Villalba"
+  ],
+  "votes": 3,
+  "official_pct": 100.0,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "cd083ac42c4fcc71914e",
+  "ballot": "01",
+  "names": [
+   "María José Miranda Ortiz",
+   "Kevin De Jesus Mejía Santiago"
+  ],
+  "votes": 32,
+  "official_pct": 27.59,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "cd083ac42c4fcc71914e",
+  "ballot": "02",
+  "names": [
+   "Valentina Montoya Ginete",
+   "Rosana Nazaret Ponce Navarro"
+  ],
+  "votes": 76,
+  "official_pct": 65.52,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "e761b3a6bcc400fffab7",
+  "ballot": "01",
+  "names": [
+   "Luis Armando Vila Sierra",
+   "Alex Gutierrez Moreno"
+  ],
+  "votes": 13,
+  "official_pct": 100.0,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "abed3d0ed6d087ba7615",
+  "ballot": "01",
+  "names": [
+   "Angelo Antonio Rodriguez Gallo",
+   "María Teresa Jiménez Rios"
+  ],
+  "votes": 12,
+  "official_pct": 85.71,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "abec29afae2c1d2e19df",
+  "ballot": "01",
+  "names": [
+   "María Dilia Mieles Barrera",
+   "Alexander Luis Ortiz Ocaña"
+  ],
+  "votes": 3,
+  "official_pct": 75.0,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "1af2e42b13bfd5f839d4",
+  "ballot": "01",
+  "names": [
+   "Duban Felipe Gonzalez Gomez",
+   "Sara Sofía Andrade Ureche"
+  ],
+  "votes": 117,
+  "official_pct": 94.35,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "cde4255a9e3c608994d1",
+  "ballot": "01",
+  "names": [
+   "Mateo Fernández Varón",
+   "Juan José Gómez Paternina"
+  ],
+  "votes": 54,
+  "official_pct": 37.24,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "cde4255a9e3c608994d1",
+  "ballot": "02",
+  "names": [
+   "Cesar Santiago Contreras Leal",
+   "Vanessa Alexandra Diaz Acosta"
+  ],
+  "votes": 86,
+  "official_pct": 59.31,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "b69e2580c933bcc542fc",
+  "ballot": "01",
+  "names": [
+   "Juan José Echavarría Leal",
+   "Sofía Valentina Santana Gordillo"
+  ],
+  "votes": 77,
+  "official_pct": 41.4,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "b69e2580c933bcc542fc",
+  "ballot": "02",
+  "names": [
+   "Camila Andrea Amaya Lugo",
+   "Daniela Duva Quevedo"
+  ],
+  "votes": 30,
+  "official_pct": 16.13,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "b69e2580c933bcc542fc",
+  "ballot": "03",
+  "names": [
+   "Daniel Camilo Gómez Villegas",
+   "Laura Valentina Pinedo Leguizamo"
+  ],
+  "votes": 31,
+  "official_pct": 16.67,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "b69e2580c933bcc542fc",
+  "ballot": "04",
+  "names": [
+   "Nicolle Andrea Diaz Lopez",
+   "Laura Stephany Fontanilla Ponzón"
+  ],
+  "votes": 44,
+  "official_pct": 23.66,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "543955b8da82d46c813e",
+  "ballot": "01",
+  "names": [
+   "Nathalia Dau Miranda",
+   "Sandra Vanesa Casas Urieles"
+  ],
+  "votes": 829,
+  "official_pct": 59.34,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "543955b8da82d46c813e",
+  "ballot": "02",
+  "names": [
+   "Ricardo Jose Olivero Pacheco",
+   "Dario Jose Sining Gonzalez"
+  ],
+  "votes": 457,
+  "official_pct": 32.71,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "6b8f7926b198a49ba425",
+  "ballot": "01",
+  "names": [
+   "Dana Cristina Pedroza Obregón",
+   "Sara Valentina Jaimes Barbosa"
+  ],
+  "votes": 71,
+  "official_pct": 80.68,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "466e78ff9fa90170ddd2",
+  "ballot": "01",
+  "names": [
+   "Jorge David Santodomingo Hernández",
+   "Emerson Leao Peralta Jiménez"
+  ],
+  "votes": 80,
+  "official_pct": 62.5,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "f9c9d3b924ef82d0ef96",
+  "ballot": "01",
+  "names": [
+   "Carolay Pabon Lopez 202",
+   "Jose Eduardo Redondo Perez"
+  ],
+  "votes": 264,
+  "official_pct": 84.62,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "22cd4735416a686c15a3",
+  "ballot": "01",
+  "names": [
+   "John Andrés Ovalle Tarifa",
+   "Isabela Muñoz Avendaño"
+  ],
+  "votes": 48,
+  "official_pct": 38.71,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "22cd4735416a686c15a3",
+  "ballot": "02",
+  "names": [
+   "Luis Eduardo Ortega Bolívar",
+   "Laura Daniela Oviedo Esquea"
+  ],
+  "votes": 72,
+  "official_pct": 58.06,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "b31ffc7da5d7c1149a39",
+  "ballot": "01",
+  "names": [
+   "Víctor Enrique Macías Villamizar",
+   "Dency José Pacheco López"
+  ],
+  "votes": 8,
+  "official_pct": 100.0,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "d78f06055382d73095ba",
+  "ballot": "01",
+  "names": [
+   "Deriham Alexis Fontalvo Salazar",
+   "Luisa Fernanda Salgado Mercado"
+  ],
+  "votes": 48,
+  "official_pct": 46.6,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "d78f06055382d73095ba",
+  "ballot": "02",
+  "names": [
+   "Carlos Mario Martínez Ortiz",
+   "Juan David Gómez Payares"
+  ],
+  "votes": 54,
+  "official_pct": 52.43,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "273892379e27f547783b",
+  "ballot": "01",
+  "names": [
+   "Narlys Patricia Villalobo Ropain",
+   "Gregorio Alberto Peña Coronado"
+  ],
+  "votes": 6,
+  "official_pct": 100.0,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "ff2f9068933a2b26df0a",
+  "ballot": "01",
+  "names": [
+   "Juan Esteban Medina Romero",
+   "Nicole Sophe Dávila Millán"
+  ],
+  "votes": 146,
+  "official_pct": 36.68,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "ff2f9068933a2b26df0a",
+  "ballot": "02",
+  "names": [
+   "Camilo Andrés Hernández Pérez",
+   "Kenneth Miguel De La Ossa Rangel"
+  ],
+  "votes": 240,
+  "official_pct": 60.3,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "06eacbcc51b931802f29",
+  "ballot": "01",
+  "names": [
+   "Brigitte Andrea Thomas Hilarion",
+   "Clara Ines Barrios Anaya"
+  ],
+  "votes": 74,
+  "official_pct": 93.67,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "2aaff7a7dfd5fd4fb38b",
+  "ballot": "01",
+  "names": [
+   "Gary Jose Eusebio Caballero Garcia",
+   "Gabriel Jesus Celemin Guete"
+  ],
+  "votes": 56,
+  "official_pct": 87.5,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "f0842c0b04e656aaf0b3",
+  "ballot": "01",
+  "names": [
+   "Andy Villian Molina",
+   "Alina Maria Ortega Lizarazo"
+  ],
+  "votes": 157,
+  "official_pct": 21.99,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "f0842c0b04e656aaf0b3",
+  "ballot": "02",
+  "names": [
+   "Andrea Sofía Becerra Sánchez",
+   "Andrés Felipe González Polo"
+  ],
+  "votes": 99,
+  "official_pct": 13.87,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "f0842c0b04e656aaf0b3",
+  "ballot": "03",
+  "names": [
+   "Juan David Ramirez Blanco",
+   "Maria José Blanco Pinzón"
+  ],
+  "votes": 269,
+  "official_pct": 37.68,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "f0842c0b04e656aaf0b3",
+  "ballot": "04",
+  "names": [
+   "Nicoll Saray Guete Viloria",
+   "Yerly Johanna Montero Barrera"
+  ],
+  "votes": 151,
+  "official_pct": 21.15,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "07f3d0c58ca41385ec3a",
+  "ballot": "01",
+  "names": [
+   "Carlos Manuel Coronado Vargas",
+   "Ronald Stalin Pabón Suarez"
+  ],
+  "votes": 17,
+  "official_pct": 80.95,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "1511e624be651fcc494a",
+  "ballot": "01",
+  "names": [
+   "Peter Alexis Mesino Mercado",
+   "Javier Alberto Quintero Fragozo"
+  ],
+  "votes": 71,
+  "official_pct": 86.59,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "b9fee39506613f763a67",
+  "ballot": "01",
+  "names": [
+   "Lia Valentina Parejo López",
+   "Juan Camilo Mercado Foliaco"
+  ],
+  "votes": 166,
+  "official_pct": 42.24,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "b9fee39506613f763a67",
+  "ballot": "02",
+  "names": [
+   "Gabriela Eliet Granados Peñaranda",
+   "Valeria Vanessa Camargo Vilarete"
+  ],
+  "votes": 87,
+  "official_pct": 22.14,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "b9fee39506613f763a67",
+  "ballot": "03",
+  "names": [
+   "Samuel David Alvarado",
+   "Valeria Diaz Del Guercio"
+  ],
+  "votes": 132,
+  "official_pct": 33.59,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "184a9ee59c2d60908e2d",
+  "ballot": "01",
+  "names": [
+   "Eduardo David Teran Montalvo",
+   "Deiby Yesith Pacheco Barrios"
+  ],
+  "votes": 67,
+  "official_pct": 89.33,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "2253e1995690b8e994f9",
+  "ballot": "01",
+  "names": [
+   "Jhon Jairo Olivos Ceballos",
+   "Michelle Paola Pérez Acosta"
+  ],
+  "votes": 442,
+  "official_pct": 85.83,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "c934e500e2429839a966",
+  "ballot": "01",
+  "names": [
+   "Ali Yurais Mejia Vega",
+   "Megan Salome Madroñero Bastidas"
+  ],
+  "votes": 44,
+  "official_pct": 12.29,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "c934e500e2429839a966",
+  "ballot": "02",
+  "names": [
+   "Killiams Yasith Julio De La Hoz",
+   "Camila Andrea Bolaño Rodríguez"
+  ],
+  "votes": 285,
+  "official_pct": 79.61,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "11cc46b28d973a3f20c6",
+  "ballot": "01",
+  "names": [
+   "Lilibeth Patricia Pedraza Alvarez",
+   "Dinora Beatriz Sanchez Solano"
+  ],
+  "votes": 44,
+  "official_pct": 91.67,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "e65e4db2b8e07e15e6e2",
+  "ballot": "01",
+  "names": [
+   "Sebastian David Reales Duran",
+   "Jose Francisco Segrera Meza"
+  ],
+  "votes": 70,
+  "official_pct": 100.0,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "7127ec04ebd57c1ca976",
+  "ballot": "01",
+  "names": [
+   "Lisseth Cristina Villanueva Montaño",
+   "Carmen Manuela Reyes Lizcano"
+  ],
+  "votes": 54,
+  "official_pct": 94.74,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "b7f3a71fd982db1c364d",
+  "ballot": "01",
+  "names": [
+   "Angella Magally Rocha Gutierrez",
+   "Marians Sofía Gómez Reyes"
+  ],
+  "votes": 433,
+  "official_pct": 90.59,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "2233731733765545c48c",
+  "ballot": "01",
+  "names": [
+   "Maria Jose Pacheco Mercado",
+   "Justin Renata Reines Suarez"
+  ],
+  "votes": 278,
+  "official_pct": 87.15,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "72165c131c75f6197962",
+  "ballot": "01",
+  "names": [
+   "Julieth Ines Ortiz Polo",
+   "Gina Paola Ulloa Campo"
+  ],
+  "votes": 85,
+  "official_pct": 98.84,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "c018ba0a6b65595c44b4",
+  "ballot": "01",
+  "names": [
+   "Nicoll George Montero Lázaro",
+   "Yesica Alejandra Cabas Gomez"
+  ],
+  "votes": 1588,
+  "official_pct": 14.72,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "c018ba0a6b65595c44b4",
+  "ballot": "02",
+  "names": [
+   "Jose David Bayona Pallares",
+   "Guillermo Alexander Pardo Montero"
+  ],
+  "votes": 3347,
+  "official_pct": 31.02,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "c018ba0a6b65595c44b4",
+  "ballot": "03",
+  "names": [
+   "Joel Josue Cova Cera",
+   "Juan Pablo Blanco Ospino"
+  ],
+  "votes": 3937,
+  "official_pct": 36.49,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "6f9a4318232813e2dc2b",
+  "ballot": "01",
+  "names": [
+   "Johana Patricia Fuenmayor Díaz",
+   "Valeria Sofia Redondo Noriega"
+  ],
+  "votes": 4476,
+  "official_pct": 51.05,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "4e9de21a9bbc06c873a6",
+  "ballot": "01",
+  "names": [
+   "Sebastian Camilo Ortiz Amador",
+   "Zharick Juliana Boneth Hernández"
+  ],
+  "votes": 2458,
+  "official_pct": 24.93,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "4e9de21a9bbc06c873a6",
+  "ballot": "02",
+  "names": [
+   "Isabella Lascarro Del Toro",
+   "Yenis Lisbeth Quintana Martinez"
+  ],
+  "votes": 3418,
+  "official_pct": 34.67,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "2edb37ead499b39da708",
+  "ballot": "01",
+  "names": [
+   "Cristian David Camargo Acuña",
+   "Frais Luis Araujo Gil"
+  ],
+  "votes": 5035,
+  "official_pct": 57.29,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ },
+ {
+  "election_id": "23cda711f1d0b3d1bc9f",
+  "ballot": "01",
+  "names": [
+   "Alejandra Alvarez Licona",
+   "Silem Barrios Pantoja"
+  ],
+  "votes": 5473,
+  "official_pct": 59.57,
+  "source": "https://elecciones.unimagdalena.edu.co/pages/publicaciondefinitivaderesultados",
+  "consulted": "2026-12-03"
+ }
+]

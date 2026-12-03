@@ -1,0 +1,128 @@
+{
+  "files": [
+    {
+      "file": "Participacion_Elecciones_2021-2023.xlsx",
+      "period": "2021-2023",
+      "sha256": "e0fce2ec3cb638aa2f2e7185105eca3e7b410bd205a44285dec25af6ce516ec1",
+      "sheets": [
+        {
+          "name": "Por elección",
+          "rows": 92,
+          "columns": [
+            "Órgano",
+            "Consejo",
+            "Estamento",
+            "Nº candidaturas",
+            "Votos candidaturas",
+            "Votos en blanco",
+            "Votos nulos",
+            "Tarjetones no marcados",
+            "Total votos (participantes)",
+            "Habilitados",
+            "% Participación",
+            "Id evento (censo)",
+            "Observaciones"
+          ]
+        },
+        {
+          "name": "Resumen",
+          "rows": 22,
+          "columns": [
+            "Órgano",
+            "Estamento",
+            "Nº elecciones",
+            "Total votos (participantes)",
+            "Habilitados",
+            "% Participación"
+          ]
+        }
+      ],
+      "elections": 89,
+      "missing": {}
+    },
+    {
+      "file": "Participacion_Elecciones_2023-2025.xlsx",
+      "period": "2023-2025",
+      "sha256": "0188be53f68212de8fc2232bc9e4c3c5db40bb909d8c2831e77ae5580cc671b4",
+      "sheets": [
+        {
+          "name": "Por elección",
+          "rows": 81,
+          "columns": [
+            "Órgano",
+            "Consejo",
+            "Estamento",
+            "Nº candidaturas",
+            "Votos candidaturas",
+            "Votos en blanco",
+            "Votos nulos",
+            "Tarjetones no marcados",
+            "Total votos (participantes)",
+            "Habilitados",
+            "% Participación",
+            "Id evento (censo)",
+            "Observaciones"
+          ]
+        },
+        {
+          "name": "Resumen",
+          "rows": 22,
+          "columns": [
+            "Órgano",
+            "Estamento",
+            "Nº elecciones",
+            "Total votos (participantes)",
+            "Habilitados",
+            "% Participación"
+          ]
+        }
+      ],
+      "elections": 78,
+      "missing": {}
+    },
+    {
+      "file": "Participacion_Elecciones_2025-2028.xlsx",
+      "period": "2025-2028",
+      "sha256": "10c14d5c4051869a737ee48d94e389b665e2b2fae38c4af3024f6aa90a7fe1fd",
+      "sheets": [
+        {
+          "name": "Por elección",
+          "rows": 108,
+          "columns": [
+            "Órgano",
+            "Consejo",
+            "Estamento",
+            "Nº candidaturas",
+            "Votos candidaturas",
+            "Votos en blanco",
+            "Votos nulos",
+            "Tarjetones no marcados",
+            "Total votos (participantes)",
+            "Habilitados",
+            "% Participación",
+            "Id evento (censo)",
+            "Observaciones"
+          ]
+        },
+        {
+          "name": "Resumen",
+          "rows": 23,
+          "columns": [
+            "Órgano",
+            "Estamento",
+            "Nº elecciones",
+            "Total votos (participantes)",
+            "Habilitados",
+            "% Participación"
+          ]
+        }
+      ],
+      "elections": 105,
+      "missing": {}
+    }
+  ],
+  "findings": [],
+  "count": 272,
+  "coverage": "Las elecciones ausentes en un periodo carecen de registro. La fuente no permite asignarles participación cero.",
+  "methodology": "Se comparan los conteos por elección, los porcentajes publicados y las dos secciones del resumen. Las categorías de votos se cotejan con el total solo si están completas. Se conservan filas originales de ambas hojas y la huella SHA-256 de cada archivo."
+}
